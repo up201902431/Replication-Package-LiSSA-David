@@ -16,7 +16,7 @@ import edu.kit.kastel.sdq.lissa.ratlr.elementstore.ElementStore;
 import edu.kit.kastel.sdq.lissa.ratlr.knowledge.Element;
 
 public abstract class Classifier {
-    protected static final int DEFAULT_THREAD_COUNT = 100;
+    protected static final int DEFAULT_THREAD_COUNT = 10;
 
     static final String CONFIG_NAME_SEPARATOR = "_";
 
